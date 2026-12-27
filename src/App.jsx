@@ -1,28 +1,47 @@
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import Skills from "./components/Skills";
-import Education from "./components/Education";
-import Experience from "./components/Experience";
-import Portfolio from "./components/Portfolio";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
+import { Component, lazy, Suspense, useState } from "react";
 import { LanguageProvider } from "./context/LanguageContext";
 
+const RoomExperience = lazy(() => import("./room/RoomExperience"));
+const WebVersion = lazy(() => import("./web/WebVersion"));
+
+const supportsWebGL = () => {
+  const context = document.createElement("canvas").getContext("webgl2");
+  context?.getExtension("WEBGL_lose_context")?.loseContext();
+  return Boolean(context);
+};
+
+class RoomBoundary extends Component {
+  state = { hasFailed: false };
+
+  static getDerivedStateFromError() {
+    return { hasFailed: true };
+  }
+
+  componentDidCatch(error) {
+    console.error("The room could not be shown:", error);
+  }
+
+  render() {
+    return this.state.hasFailed ? <WebVersion isFallback /> : this.props.children;
+  }
+}
+
 export default function App() {
+  // "text" was this version's first name, so older links keep working.
+  const [wantsWeb] = useState(() => ["web", "text"].includes(new URLSearchParams(window.location.search).get("view")));
+  const [canShowRoom, setCanShowRoom] = useState(() => wantsWeb || supportsWebGL());
+
   return (
     <LanguageProvider>
-      <div className="min-h-screen bg-warm-50 dark:bg-warm-900">
-        <Navbar />
-        <main className="max-w-7xl mx-auto pt-16 md:pt-20 px-4 sm:px-6">
-          <Hero />
-          <Skills />
-          <Education />
-          <Experience />
-          <Portfolio />
-          <Contact />
-        </main>
-        <Footer />
-      </div>
+      <Suspense fallback={<div className={`min-h-dvh ${wantsWeb ? "bg-[#F1F1EE] dark:bg-[#141413]" : "bg-warm-900"}`} />}>
+        {wantsWeb || !canShowRoom ? (
+          <WebVersion isFallback={!canShowRoom} />
+        ) : (
+          <RoomBoundary>
+            <RoomExperience onContextLost={() => setCanShowRoom(false)} />
+          </RoomBoundary>
+        )}
+      </Suspense>
     </LanguageProvider>
   );
 }

@@ -11,6 +11,72 @@ export const translations = {
       about: "About"
     },
 
+    // Room
+    room: {
+      intro: "Front-end developer from Gorontalo, Indonesia. My work, my guitar and my phone are all in this room. Have a look around.",
+      enter: "Wake up",
+      loading: "Loading the room",
+      webVersion: "Web version",
+      switchLanguage: "Bahasa Indonesia",
+      menu: "What's in the room",
+      backTo: {
+        bed: "Back to bed",
+        desk: "Back to the desk",
+        shelf: "Back to the drawers",
+        frames: "Back to the pictures",
+        music: "Back to the guitar"
+      },
+      lookHint: "Drag to look around. Click a thing to open it, or a ring on the floor to walk there.",
+      lightOn: "Make it night",
+      lightOff: "Make it day",
+      soundOn: "Sound on",
+      soundOff: "Sound off",
+      close: "Close",
+      allProjects: "All projects",
+      projectsHint: "Four projects I built. Pick one to read about it. It shows up on the laptop.",
+      portraitAlt: "Agung smiling in front of Prambanan temple",
+      gpa: "GPA",
+      copyEmail: "Copy address",
+      guitarHint: "Drag across the strings to strum, or press one to pluck it.",
+      musicHint: "What I'm playing on Spotify right now, or the last thing I played.",
+      musicLoading: "Asking Spotify what's on.",
+      musicFailed: "Spotify isn't answering at the moment. My profile still opens from the link below.",
+      musicAlt: "Track shown on Agung's Spotify profile",
+      openSpotify: "Open it on Spotify",
+      openRoom: "Go to the 3D room",
+      fallback: "This device couldn't show the 3D room, so here is everything as a regular page.",
+      objects: {
+        portfolio: { title: "Things I've built", thing: "Laptop" },
+        cv: { title: "My CV", thing: "Green folder" },
+        experience: { title: "Where I've worked", thing: "Lanyards on the coat stand" },
+        skills: { title: "What I work with", thing: "Stickers on the drawers" },
+        education: { title: "Me, and where I studied", thing: "Picture frames" },
+        contact: { title: "Message me", thing: "Phone on the bed" },
+        guitar: { title: "Play my guitar", thing: "Guitar" },
+        music: { title: "What I'm listening to", thing: "Speakers" }
+      }
+    },
+
+    // Web version
+    web: {
+      skipToContent: "Skip to the content",
+      room: "3D room",
+      menu: "Menu",
+      closeMenu: "Close menu",
+      lightTheme: "Light theme",
+      darkTheme: "Dark theme",
+      openProject: "Open project",
+      showProject: "Show",
+      backToPage: "Back to the page",
+      nextProject: "Next project",
+      summaries: {
+        thu: "Savings for Hajj and Umrah in one web app. Members pay online through Midtrans, and WhatsApp reminds them when a payment is due.",
+        geolocation: "An interactive map of North Gorontalo Regency. Search for a place, switch layers and open its details.",
+        simikom: "School committee fees at SD Laboratorium UNG, moved from paper to the web. Parents see what is paid, administrators get their reports.",
+        ksl: "The official site of UNG's Linux study group, with news, events, learning resources and member portfolios."
+      }
+    },
+
     // Hero Section
     hero: {
       role: "Front-End Developer",
@@ -59,7 +125,7 @@ export const translations = {
       institutions: {
         ung: "Universitas Negeri Gorontalo",
         ub: "Universitas Brawijaya",
-        smk: "SMK Negeri 1 Gorontalo"
+        smk: "SMK Negeri 1 Limboto"
       },
       descriptions: {
         ung: "Focused on web development, database management, and software engineering. Graduated with a strong foundation in both technical and analytical skills.",
@@ -245,6 +311,8 @@ export const translations = {
       messagePlaceholder: "Tell me about your project...",
       send: "Send Message",
       sending: "Sending...",
+      sent: "Message sent. I'll get back to you soon.",
+      failed: "The message didn't go through. Try again, or email me directly.",
       copied: "Copied!",
       clickToCopy: "Click to copy",
       letsConnect: "Let's Connect",
@@ -272,6 +340,72 @@ export const translations = {
       portfolio: "Portofolio",
       contact: "Kontak",
       about: "Tentang"
+    },
+
+    // Room
+    room: {
+      intro: "Front-end developer dari Gorontalo. Hasil kerja, gitar, sampai HP saya ada di kamar ini. Silakan lihat-lihat.",
+      enter: "Bangun",
+      loading: "Menyiapkan kamar",
+      webVersion: "Versi web",
+      switchLanguage: "English",
+      menu: "Isi kamar",
+      backTo: {
+        bed: "Kembali ke kasur",
+        desk: "Kembali ke meja",
+        shelf: "Kembali ke laci",
+        frames: "Kembali ke bingkai foto",
+        music: "Kembali ke gitar"
+      },
+      lookHint: "Geser untuk menoleh. Klik benda untuk membukanya, atau lingkaran di lantai untuk jalan ke sana.",
+      lightOn: "Jadikan malam",
+      lightOff: "Jadikan siang",
+      soundOn: "Nyalakan suara",
+      soundOff: "Matikan suara",
+      close: "Tutup",
+      allProjects: "Semua proyek",
+      projectsHint: "Empat proyek yang saya bangun. Pilih satu untuk membaca ceritanya. Tampilannya muncul di laptop.",
+      portraitAlt: "Agung tersenyum di depan Candi Prambanan",
+      gpa: "IPK",
+      copyEmail: "Salin alamat",
+      guitarHint: "Geser melewati senar untuk menggenjreng, atau tekan satu untuk memetiknya.",
+      musicHint: "Lagu yang sedang saya putar di Spotify, atau yang terakhir saya putar.",
+      musicLoading: "Menanyakan lagunya ke Spotify.",
+      musicFailed: "Spotify sedang tidak menjawab. Profil saya tetap bisa dibuka lewat tautan di bawah.",
+      musicAlt: "Lagu yang tampil di profil Spotify Agung",
+      openSpotify: "Buka di Spotify",
+      openRoom: "Masuk ke kamar 3D",
+      fallback: "Perangkat ini tidak bisa menampilkan kamar 3D, jadi semua isinya ada di halaman biasa ini.",
+      objects: {
+        portfolio: { title: "Yang saya bangun", thing: "Laptop" },
+        cv: { title: "CV saya", thing: "Map hijau" },
+        experience: { title: "Tempat saya bekerja", thing: "Lanyard di gantungan" },
+        skills: { title: "Yang saya kuasai", thing: "Stiker di laci" },
+        education: { title: "Saya, dan tempat saya belajar", thing: "Bingkai foto" },
+        contact: { title: "Kirim pesan", thing: "HP di kasur" },
+        guitar: { title: "Mainkan gitar saya", thing: "Gitar" },
+        music: { title: "Yang sedang saya dengar", thing: "Speaker" }
+      }
+    },
+
+    // Web version
+    web: {
+      skipToContent: "Langsung ke isi",
+      room: "Kamar 3D",
+      menu: "Menu",
+      closeMenu: "Tutup menu",
+      lightTheme: "Tema terang",
+      darkTheme: "Tema gelap",
+      openProject: "Buka proyek",
+      showProject: "Tampilkan",
+      backToPage: "Kembali ke halaman",
+      nextProject: "Proyek berikutnya",
+      summaries: {
+        thu: "Tabungan Haji dan Umrah dalam satu aplikasi web. Anggota membayar online lewat Midtrans, dan WhatsApp mengingatkan saat waktunya membayar.",
+        geolocation: "Peta interaktif Kabupaten Gorontalo Utara. Cari lokasi, ganti layer, lalu buka detailnya.",
+        simikom: "Iuran komite SD Laboratorium UNG, dari pencatatan manual ke web. Orang tua melihat status pembayaran, admin mendapat laporannya.",
+        ksl: "Website resmi Kelompok Studi Linux UNG, berisi berita, acara, sumber belajar, dan portofolio anggota."
+      }
     },
 
     // Hero Section
@@ -322,7 +456,7 @@ export const translations = {
       institutions: {
         ung: "Universitas Negeri Gorontalo",
         ub: "Universitas Brawijaya",
-        smk: "SMK Negeri 1 Gorontalo"
+        smk: "SMK Negeri 1 Limboto"
       },
       descriptions: {
         ung: "Fokus pada pengembangan web dan manajemen basis data. Lulus dengan fondasi kuat dalam keterampilan teknis dan analitis.",
@@ -508,6 +642,8 @@ export const translations = {
       messagePlaceholder: "Ceritakan tentang proyek Anda...",
       send: "Kirim Pesan",
       sending: "Mengirim...",
+      sent: "Pesan terkirim. Saya akan segera membalas.",
+      failed: "Pesan gagal terkirim. Coba lagi, atau kirim lewat email.",
       copied: "Tersalin!",
       clickToCopy: "Klik untuk menyalin",
       letsConnect: "Mari Terhubung",

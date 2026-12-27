@@ -8,11 +8,12 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        heading: ['Outfit', 'system-ui', 'sans-serif'],
-        body: ['Inter', 'system-ui', 'sans-serif'],
-        mono: ['JetBrains Mono', 'monospace'],
+        heading: ['Schibsted Grotesk Variable', 'system-ui', 'sans-serif'],
+        body: ['Schibsted Grotesk Variable', 'system-ui', 'sans-serif'],
       },
       colors: {
+        line: 'var(--line)',
+        muted: 'var(--muted)',
         warm: {
           50: '#FAFAF9',
           100: '#F5F4F2',
